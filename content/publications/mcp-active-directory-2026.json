@@ -18,5 +18,6 @@
   "venue": "IEEE International Conference on Intelligent Systems and Interdisciplinary Applications (ISAIA)",
   "type": "conference",
   "status": "accepted",
-  "featured": true
+  "featured": false,
+  "projectIds": []
 }
