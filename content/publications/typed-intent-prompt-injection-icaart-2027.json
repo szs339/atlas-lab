@@ -1,0 +1,23 @@
+{
+  "id": "typed-intent-prompt-injection-icaart-2027",
+  "published": true,
+  "title": "Evaluating the Value and Adaptive Limits of Typed Intent for Prompt-Injection Detection",
+  "authors": [
+    {
+      "name": "Viraj Mishra",
+      "personId": "mishra-viraj"
+    },
+    {
+      "name": "Suman Saha",
+      "personId": "suman-saha"
+    }
+  ],
+  "year": 2027,
+  "venue": "19th International Conference on Agents and Artificial Intelligence (ICAART), February 2027, Valletta, Malta",
+  "type": "conference",
+  "status": "accepted",
+  "projectIds": [
+    "prompt-injection"
+  ],
+  "featured": false
+}

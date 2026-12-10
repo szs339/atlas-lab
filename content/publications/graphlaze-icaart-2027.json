@@ -1,0 +1,21 @@
+{
+  "id": "graphlaze-icaart-2027",
+  "published": true,
+  "title": "GraphLaze: Evaluating Structural Information in LLM-Based Lazification",
+  "authors": [
+    {
+      "name": "Dev Pratap Singh",
+      "personId": "dev-pratap-singh"
+    },
+    {
+      "name": "Suman Saha",
+      "personId": "suman-saha"
+    }
+  ],
+  "year": 2027,
+  "venue": "19th International Conference on Agents and Artificial Intelligence (ICAART), February 2027, Valletta, Malta",
+  "type": "conference",
+  "status": "accepted",
+  "projectIds": [],
+  "featured": false
+}
