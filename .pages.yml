@@ -287,6 +287,10 @@ content:
             label: Funding heading
             type: string
             required: true
+          - name: fundingNotReceived
+            label: Funding not received status
+            type: string
+            required: true
           - name: resources
             label: Resources
             type: string
@@ -1345,6 +1349,7 @@ content:
           values:
             - active
             - completed
+            - not-received
       - name: amount
         label: Amount (optional)
         type: number

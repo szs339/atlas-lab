@@ -53,7 +53,7 @@ export const schemas = {
   }),
   funding: z.strictObject({ ...common, title: text, sponsor: text, awardId: optionalText,
     description: optionalText, awardPeriod: optionalText,
-    startDate: optionalDate, endDate: optionalDate, status: z.enum(['active', 'completed']),
+    startDate: optionalDate, endDate: optionalDate, status: z.enum(['active', 'completed', 'not-received']),
     amount: z.number().finite().nonnegative().nullish(), currency: z.enum(['USD', 'EUR', 'GBP']).default('USD'),
     amountLabel: optionalText, investigators: array(text), projectIds: ids, url: optionalUrl
   }),
